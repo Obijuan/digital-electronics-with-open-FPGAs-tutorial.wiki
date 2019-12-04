@@ -8,7 +8,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Descripción
 
-La icezum Alhambra dispone de un total de **32 pines de E/S** repartidos en diferentes conectores. Aprenderemos a conectar **LEDs externos** a los pines de **3.3V** de la FPGA y cómo hacerlos **parpadear** desde circuitos en Icestudio. Veremos cómo hacer distintos tipos de **circuitos físicos** para colocar estos LEDs
+La Icezum Alhambra dispone de un total de **32 pines de E/S** repartidos en diferentes conectores. Aprenderemos a conectar **LEDs externos** a los pines de **3.3V** de la FPGA y cómo hacerlos **parpadear** desde circuitos en Icestudio. Veremos cómo hacer distintos tipos de **circuitos físicos** para colocar estos LEDs
 
 # Colección
 
@@ -19,8 +19,8 @@ La icezum Alhambra dispone de un total de **32 pines de E/S** repartidos en dife
 * [Material necesario](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#material-necesario)
 * [Documentación de la Icezum Alhambra](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#documentaci%C3%B3n-de-la-icezum-alhambra)
 * [Pines de la Icezum Alhambra](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#pines-de-la-icezum-alhambra)
-  * [Conectores hembra de 5v](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-hembra-de-5v)
-  * [Conectores macho de 5v con alimentación y masa](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-de-es-macho-de-5v-con-alimentaci%C3%B3n-y-masa)
+  * [Conectores hembra de 5V](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-hembra-de-5v)
+  * [Conectores macho de 5V con alimentación y masa](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-de-es-macho-de-5v-con-alimentaci%C3%B3n-y-masa)
   * [Conectores macho de E/S de 3.3V (GPx)](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-de-es-macho-de-33v-gpx)
   * [Conectores macho para entradas analógicas](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#conectores-macho-para-entradas-anal%C3%B3gicas)
 * [Conectando un LED externo a los pines de 3.3V](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-8:-Pines-y-LEDs-externos#ejemplo-1-conectando-un-led-externo-a-los-pines-de-33v)
