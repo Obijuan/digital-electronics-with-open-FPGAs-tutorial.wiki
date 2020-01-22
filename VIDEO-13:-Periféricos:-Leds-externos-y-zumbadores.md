@@ -8,7 +8,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Descripción
 
-Conectaremos a nuestros circuitos **LEDs externos** a los pines de 5v, para incorporarlos a nuestros papeles. También añadiremos **zumbadores**, con los que podremos crear **sonidos**
+Conectaremos a nuestros circuitos **LEDs externos** a los pines de 5v, para incorporarlos a nuestros paneles. También añadiremos **zumbadores**, con los que podremos crear **sonidos**
 
 # ¡Icestudio 0.3.2-Beta!
 
