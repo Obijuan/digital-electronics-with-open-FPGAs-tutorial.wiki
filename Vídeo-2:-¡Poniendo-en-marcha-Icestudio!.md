@@ -139,19 +139,19 @@ sudo apt install libgconf-2-4
 
 #### NOTA sobre Linux Mint
 
-Para que funcione Icestudio es necesario que nuesro usuario pertenezca al grupo **plugdev**. En distribuciones como Ubuntu esto es así, pero algunos usuarios han [reportado problemas en Linux Mint](https://github.com/FPGAwars/icestudio/issues/406). la solución es abrir un terminal y escribir este comando:
+[Miguel Grassi ha reportado este error](https://github.com/FPGAwars/icestudio/issues/406):
+
+```
+ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+```
+
+Para que funcione Icestudio es necesario que nuesro usuario pertenezca al grupo **plugdev**. En distribuciones como Ubuntu esto ya viene configurado, pero en el caso de Linux Mint lo tenemos que hacer nosotros. La solución es abrir un terminal y escribir este comando:
 
 ```
 sudo usermod -a -G plugdev usuario
 ```
 
 Donde "usuario" es el login de usuario. Después habrá que reiniciar el sistema para que tenga efecto
-
-Cuando no se tienen permiso el mensaje que aparece en icestudio es este:
-
-```
-ftdi_usb_get_strings failed: -4 (libusb_open() failed)
-```
 
 ### Windows
 
