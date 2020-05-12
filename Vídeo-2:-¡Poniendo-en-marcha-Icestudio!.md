@@ -137,6 +137,22 @@ Es debido a que la biblioteca **ligconf-2-4 no está instalada**. En principio s
 sudo apt install libgconf-2-4
 ```
 
+#### NOTA sobre Linux Mint
+
+Para que funcione Icestudio es necesario que nuesro usuario pertenezca al grupo **plugdev**. En distribuciones como Ubuntu esto es así, pero algunos usuarios han [reportado problemas en Linux Mint](https://github.com/FPGAwars/icestudio/issues/406). la solución es abrir un terminal y escribir este comando:
+
+```
+sudo usermod -a -G plugdev usuario
+```
+
+Donde "usuario" es el login de usuario. Después habrá que reiniciar el sistema para que tenga efecto
+
+Cuando no se tienen permiso el mensaje que aparece en icestudio es este:
+
+```
+ftdi_usb_get_strings failed: -4 (libusb_open() failed)
+```
+
 ### Windows
 
 Mostraremos los pantallazos para **Windows 10**, aunque el proceso es similar para los windows anteriores. Una vez descargado el instalador lo ejecutamos, haciendo doble click en el archivo descargado en el paso 1. Dependiendo de los antivirus que tengamos instalados, podrán salir varias **ventanas de advertencia**:
