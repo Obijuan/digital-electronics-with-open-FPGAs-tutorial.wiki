@@ -71,17 +71,17 @@ En los ordenadores actuales, lo normal es que sean de **64 bits**. Según nuestr
 
 |  Fichero a descargar  | Plataforma         | Descripción         |
 |-----------------------|--------------------|---------------------|
-|  [icestudio-0.3.1-linux64.AppImage](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-linux64.AppImage)                 | GNU/Linux, 64-bits | Appimage ejecutable |
-|  [icestudio-0.3.1-win64.exe](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-win64.exe) | Windows 10, 8, 7, 64-bits | Instalador (Archivo ejecutable) |
-| [icestudio-0.3.1-osx64.dmg](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-osx64.dmg) | Mac OSX-64 | Instalador para mac |
+|  [icestudio-0.5.0-linux64.AppImage](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-linux64.AppImage)                 | GNU/Linux, 64-bits | Appimage ejecutable |
+|  [icestudio-0.5.0-win64.exe](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-win64.exe) | Windows 10, 8, 7, 64-bits | Instalador (Archivo ejecutable) |
+| [icestudio-0.5.0-osx64.dmg](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-osx64.dmg) | Mac OSX-64 | Instalador para mac |
 
 Si lo que tenemos es un ordenador de **32 bits**, nos descargamos estos ficheros para nuestra plataforma
 
 |  Fichero a descargar  | Plataforma         | Descripción         |
 |-----------------------|--------------------|---------------------|
-| [icestudio-0.3.1-linux32.AppImage](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-linux32.AppImage)                 | GNU/Linux, 32-bits | Appimage ejecutable |
-| [icestudio-0.3.1-win32.exe](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-win32.exe) | Windows 10, 8, 7, 32-bits | Instalador (Archivo ejecutable) |
-| [cestudio-0.3.1-osx32.zip](https://github.com/FPGAwars/icestudio/releases/download/0.3.1/icestudio-0.3.1-osx32.zip) | Instalador para mac | Mac OSX-32 bits | Instalador para mac |
+| [icestudio-0.5.0-linux32.AppImage](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-linux32.AppImage)                 | GNU/Linux, 32-bits | Appimage ejecutable |
+| [icestudio-0.5.0-win32.exe](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-win32.exe) | Windows 10, 8, 7, 32-bits | Instalador (Archivo ejecutable) |
+| [cestudio-0.5.0-osx32.zip](https://github.com/FPGAwars/icestudio/releases/download/0.5.0/icestudio-0.5.0-osx32.zip) | Instalador para mac | Mac OSX-32 bits | Instalador para mac |
 
 ## Paso 2: Ejecutar el instalador
 
@@ -120,8 +120,8 @@ Cerramos la ventana y hacemos **doble click** en el instalador. Se nos abrirá d
 Los **usuarios avanzados** lo harán directamente con estos comandos:
 
 ```
-chmod +x icestudio-0.3.1-linux64.AppImage
-./icestudio-0.3.1-linux64.AppImage
+chmod +x icestudio-0.5.0-linux64.AppImage
+./icestudio-0.5.0-linux64.AppImage
 ```
 
 #### NOTA sobre Ubuntu 18.04
