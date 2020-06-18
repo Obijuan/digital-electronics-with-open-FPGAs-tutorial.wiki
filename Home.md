@@ -72,7 +72,7 @@ El curso queda oficialmente completado cuando se alcanza el rango de **Caballero
 |  ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/22-Caballero-Jedi-min.png) |[Joaquín Cubillo](https://github.com/jcubilloarr)  |  600  | ([PDF](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/008-certificado-Joaquin-Cubillo.pdf)) ([PNG](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/008-certificado-Joaquin-Cubillo.png)) | 17-Febrero-2019 |
 |  ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/22-Caballero-Jedi-min.png) |[Santiago Ventura](https://github.com/makerventura)  |  680  | ([PDF](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/009-certificado-Santiago-Ventura.pdf)) ([PNG](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/009-certificado-Santiago-Ventura.png)) | 27-Febrero-2019 |
 |  ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/22-Caballero-Jedi-min.png) |[Estudio Roble](https://github.com/EstudioRoble)  |  1030  | ([PDF](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/010-certificado-Angel-Espeso-Estudio-Roble.pdf)) ([PNG](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/certificados/010-certificado-Angel-Espeso-Estudio-Roble.png)) | 4-Mayo-2020 |
-
+|  ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/22-Caballero-Jedi-min.png) |[Alberto Nicás (Altenife)](https://github.com/altenife)  |  2240  | ([PDF]()) ([PNG]()) | 18-Junio-2020 |
 
 ### Tercer curso
 
@@ -82,7 +82,6 @@ Estudiante que se encuentran cursando el **tercer año** de la **academia de Har
 
 |Divisa  | Nombe             | Rango    | BitPoints | Tutorial | 
 |--------|-------------------|----------|-----------|----------|
-| ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/21-Jedi-N3-min.png)|    Altenife | Jedi Nivel 3| 520 (+1520)| T30 |
 | ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/20-Jedi-N2-min.png)|    Viriato (@SrViriato) | Jedi Nivel 2| 495 (+170)| T29 |
 | ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/19-Jedi-N1-min.png)|    Gut-mart  | Jedi Nivel 1| 475 (+480)| T28 |
 | ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/rangos/png/19-Jedi-N1-min.png)|    Andrés Prieto-Moreno (aprieto) | Jedi Nivel 1| 455 (+360)| T27 |
