@@ -14,6 +14,7 @@ Aprenderemos a **Instalar** la herramienta [Icestudio](https://github.com/FPGAwa
   * [Paso 2: Ejecutar el instalador](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!#paso-2-ejecutar-el-instalador)
     * [GNU/Linux](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!#gnulinux)
       * [Nota sobre Ubuntu 18.04](#nota-sobre-ubuntu-1804)
+      * [Nota sobre Ubuntu 20.04](#nota-sobre-ubuntu-2004)
       * [Nota sobre Linux Mint](#nota-sobre-linux-mint)
     * [Windows](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!#windows)
     * [Mac](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!#mac)
