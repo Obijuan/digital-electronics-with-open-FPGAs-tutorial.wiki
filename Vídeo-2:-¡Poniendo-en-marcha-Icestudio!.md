@@ -138,6 +138,19 @@ Es debido a que la biblioteca **ligconf-2-4 no está instalada**. En principio s
 sudo apt install libgconf-2-4
 ```
 
+#### NOTA sobre ubuntu 20.04
+
+Si al instalar la toolchain desde icestuio aparece un recuadro rojo, con el error: "ModuleNotFoundError: No module named 'distutils.spawn' haz lo siguiente:
+
+* Cierra icestudio
+* Instala el paquete python3-distutil:
+
+```
+sudo apt install python3-distutils
+```
+* Arranca icestudio
+* Instala la toolchain: Herramientas/Toolchain/Instalar
+
 #### NOTA sobre Linux Mint
 
 [Miguel Grassi ha reportado este error](https://github.com/FPGAwars/icestudio/issues/406):
