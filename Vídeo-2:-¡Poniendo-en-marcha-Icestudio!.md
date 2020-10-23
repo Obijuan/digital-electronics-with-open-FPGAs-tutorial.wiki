@@ -140,7 +140,11 @@ sudo apt install libgconf-2-4
 
 #### NOTA sobre ubuntu 20.04
 
-Si al instalar la toolchain desde icestuio aparece un recuadro rojo, con el error: "ModuleNotFoundError: No module named 'distutils.spawn' haz lo siguiente:
+Si al instalar la toolchain desde icestuio aparece un recuadro rojo, con el error: "ModuleNotFoundError: No module named 'distutils.spawn' 
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/Tutorial-02/icestudio-linux-error-distutils.png)
+
+haz lo siguiente:
 
 * Cierra icestudio
 * Instala el paquete python3-distutil:
