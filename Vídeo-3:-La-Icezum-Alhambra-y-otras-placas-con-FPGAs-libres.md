@@ -9,7 +9,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 # Descripción
 
-Las herramientas que usaremos en estos tutoriales son [Icestudio](https://github.com/FPGAwars/icestudio) y la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Pero existen otras placas con **FPGAs libres** que se están desarrollando en la comunidad. La icezum Alhambra es una placa libre, y puedes ver sus tripas usando herramientas libres como [Kicad](http://kicad-pcb.org/). También puedes ver cómo están hechos sus componentes 3D y sus accesorios, con [Freecad](https://www.freecadweb.org). Es importante ser conscientes de lo que implican las tecnologías libres: **¡Acceso total a sus planos!** ¡Esto nos da un inmenso poder! Las empresas van y vienen, y con ellas sus productos. Pero **lo libre permanece**
+Las herramientas que usaremos en estos tutoriales son [Icestudio](https://github.com/FPGAwars/icestudio) y la placa [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki). Pero existen otras placas con **FPGAs libres** que se están desarrollando en la comunidad. La icezum Alhambra es una placa libre, y puedes ver sus tripas usando herramientas libres como [Kicad](http://kicad.org/). También puedes ver cómo están hechos sus componentes 3D y sus accesorios, con [Freecad](https://www.freecadweb.org). Es importante ser conscientes de lo que implican las tecnologías libres: **¡Acceso total a sus planos!** ¡Esto nos da un inmenso poder! Las empresas van y vienen, y con ellas sus productos. Pero **lo libre permanece**
 
 # Contenido
 
@@ -218,7 +218,7 @@ Y por supuesto, aprovechamos para tomarnos unas cervezas juntos, y ponernos al d
 
 ## Kicad
 
-La [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) es una placa libre. Todos sus ficheros fuente y de fabricación están disponibles. La **versión 1.0** la hizo Eladio en Altium y yo la migré a [Kicad](http://kicad-pcb.org/), que es una **herramienta libre de diseño de PCBs**, impulsada por el CERN (La organización Europea de Investigaciones Nucleares)
+La [Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki) es una placa libre. Todos sus ficheros fuente y de fabricación están disponibles. La **versión 1.0** la hizo Eladio en Altium y yo la migré a [Kicad](http://kicad.org/), que es una **herramienta libre de diseño de PCBs**, impulsada por el CERN (La organización Europea de Investigaciones Nucleares)
 
 La versión actual es la **1.1**, que tiene unos ligeros cambios y correcciones, y se hicieron también con Altium, y están pendientes de migrarse a Kicad (pero el fichero fuente en Altium y los ficheros de fabricación (Gerbers) están disponibles en el repositorio)
 
@@ -381,7 +381,7 @@ Existen algunos **accesorios 3D libres** para imprimir, para la Icezum Alhambra,
 * [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
 * [AlhambraBits](https://alhambrabits.com/)
 * [Icestudio](https://github.com/FPGAwars/icestudio)
-* [Kicad](http://kicad-pcb.org/)
+* [Kicad](http://kicad.org/)
 * [Rincón Ingenieril](https://www.rinconingenieril.es/)
 * [FreeCAD](https://www.freecadweb.org)
 
